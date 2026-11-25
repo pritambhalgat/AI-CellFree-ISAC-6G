@@ -81,3 +81,18 @@ Results are saved under `results/`.
 ## IP and publication caution
 
 Before making this repository public, obtain advice from a qualified Indian IP professional about prior art, novelty, inventive step, ownership, inventorship, patent eligibility and disclosure timing. Keep potentially patentable enabling details private until that review is complete. Do not label the framework “patent pending” unless a separate technical patent application has actually been filed.
+## Registered Design – Contributors and Proprietors
+
+**Title:** Distributed Communications Integrated Device
+
+**Registered Design No.:** 510669-001
+
+**Registered Proprietors:**
+- Mr. Pritam Bhalgat
+- Dr. Pratibha Chavan
+
+**Registration Date:** 24 July 2026
+
+This repository documents the associated research and software development framework for AI-assisted joint communication, integrated sensing and adaptive resource allocation for distributed Cell-Free 6G networks.
+
+The acknowledgement of registered proprietors does not imply that the registered design certificate itself grants patent protection over the software algorithms or research framework.
