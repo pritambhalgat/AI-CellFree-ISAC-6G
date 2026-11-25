@@ -96,3 +96,21 @@ Before making this repository public, obtain advice from a qualified Indian IP p
 This repository documents the associated research and software development framework for AI-assisted joint communication, integrated sensing and adaptive resource allocation for distributed Cell-Free 6G networks.
 
 The acknowledgement of registered proprietors does not imply that the registered design certificate itself grants patent protection over the software algorithms or research framework.
+## Registered Design and Contributors
+
+**Design Title:** Distributed Communications Integrated Device
+
+**Indian Design Registration No.:** 510669-001
+
+**Registered Proprietors:**
+
+1. Mr. Pritam Bhalgat
+2. Dr. Pratibha Chavan
+
+**Research Framework:**
+
+AI-Assisted Joint Communication, Integrated Sensing and Adaptive Resource Allocation for Distributed Cell-Free 6G Networks.
+
+This GitHub repository documents the associated software development, mathematical modelling, simulation framework and future hardware proof-of-concept activities related to the research concept.
+
+Both registered proprietors are acknowledged in connection with the registered design.
